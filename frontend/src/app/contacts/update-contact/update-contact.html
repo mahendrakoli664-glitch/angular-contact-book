@@ -1,0 +1,70 @@
+<div class="container mt-5">
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-5">
+
+      <div class="card shadow">
+
+        <div class="card-header bg-warning text-dark text-center">
+          <h4>Edit Contact</h4>
+        </div>
+
+        <div class="card-body">
+
+          <form (ngSubmit)="updateContact()">
+
+            <div class="mb-3">
+
+              <label>Name</label>
+
+              <input
+                type="text"
+                [(ngModel)]="contact.name"
+                name="name"
+                class="form-control"
+                required>
+
+            </div>
+
+            <div class="mb-3">
+
+              <label>Contact</label>
+
+              <input
+                type="text"
+                [(ngModel)]="contact.contact_no"
+                name="contact_no"
+                class="form-control"
+                required>
+
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-success w-100">
+
+              Update
+
+            </button>
+
+          </form>
+
+          <button
+            type="button"
+            routerLink="/dashboard"
+            class="btn btn-dark w-100 mt-3">
+
+            Cancel
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

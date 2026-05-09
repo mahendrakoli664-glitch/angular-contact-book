@@ -1,0 +1,33 @@
+<div class="container mt-5" *ngIf="contact">
+
+    <div class="card shadow border-0 w-50 mx-auto">
+
+        <div class="card-body">
+
+            <h3 class="mb-4 text-center">
+                Contact Details
+            </h3>
+
+            <p><strong>Name:</strong> {{ contact.name }}</p>
+
+            <p><strong>Contact:</strong> {{ contact.contact_no }}</p>
+
+            <p><strong>Date and Time:</strong> {{contact.createdAt}}</p>
+
+            <div class="text-center mt-4">
+
+                <button
+                    routerLink="/dashboard"
+                    class="btn btn-dark w-100">
+
+                    Back
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

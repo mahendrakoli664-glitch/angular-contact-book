@@ -1,0 +1,66 @@
+<div class="container mt-4">
+
+    <!-- HEADER -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="fw-bold">Dashboard</h3>
+        <button routerLink="/add-contact" class="btn btn-success">
+            + Add Contact
+        </button>
+    </div>
+
+    <!-- CARD WRAPPER -->
+    <div class="card shadow border-0">
+
+        <div class="card-header bg-dark text-light">
+            <h5 class="mb-0">Contact List</h5>
+        </div>
+
+        <div class="card-body p-0">
+
+            <table class="table table-hover text-center m-0">
+
+                <thead class="table-light">
+                    <tr>
+                        <th>Id</th>
+                        <th>Name</th>
+                        <th>Contact</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr *ngFor="let c of contactList; let i = index">
+                        <td>{{i + 1}}</td>
+                        <td class="fw-semibold">{{c.name}}</td>
+                        <td>{{c.contact_no}}</td>
+                        <td>
+                            <button [routerLink]="['/view-contact', c._id]" routerLinkActive="active" class="btn btn-outline-primary btn-sm me-2">
+                                View
+                            </button>
+
+                            <button [routerLink]="['/edit-contact', c._id]" routerLinkActive="active" class="btn btn-outline-warning btn-sm me-2">
+                                Edit
+                            </button>
+
+                            <button (click)="delete(c._id)" class="btn btn-outline-danger btn-sm">
+                                Delete
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr *ngIf="contactList.length === 0">
+                        <td colspan="5" class="text-muted py-3">
+                            No Contacts Found
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>

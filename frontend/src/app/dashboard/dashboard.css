@@ -1,0 +1,15 @@
+.card {
+  border-radius: 12px;
+}
+
+.table th {
+  font-weight: 600;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+.btn {
+  border-radius: 6px;
+}

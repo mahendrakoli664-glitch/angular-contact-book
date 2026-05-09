@@ -1,0 +1,47 @@
+<!-- HERO SECTION -->
+<section class="bg-dark text-light text-center p-5">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Welcome to MyApp</h1>
+        <p class="lead">Manage your contacts easily and securely</p>
+
+        <div class="mt-4 d-flex flex-column flex-sm-row justify-content-center gap-3">
+            <a routerLink="/login" class="btn btn-primary px-4">Login</a>
+            <a routerLink="/register" class="btn btn-success px-4">Register</a>
+        </div>
+    </div>
+</section>
+
+<div class="container mt-5">
+
+    <div class="card shadow border-0 mb-4" *ngIf="userName">
+
+        <div class="card-body">
+
+            <h4 class="mb-1">
+                Welcome, {{ userName }}
+            </h4>
+
+            <small class="text-muted">
+                {{ userEmail }}
+            </small>
+
+            <div class="mt-4 d-flex flex-column flex-md-row gap-3">
+
+                <a routerLink="/profile" class="btn btn-primary">
+                    Update Profile
+                </a>
+
+                <button type="button" (click)="deleteAccount()" class="btn btn-danger">
+
+                    Delete Profile
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+

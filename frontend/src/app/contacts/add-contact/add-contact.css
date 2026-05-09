@@ -1,0 +1,16 @@
+.card {
+  border-radius: 12px;
+}
+
+.form-control {
+  border-radius: 8px;
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: #198754;
+}
+
+button {
+  border-radius: 6px;
+}

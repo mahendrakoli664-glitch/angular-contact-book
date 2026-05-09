@@ -1,0 +1,18 @@
+.register-card {
+  width: 350px;
+  border-radius: 12px;
+  background: white;
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: #667eea;
+}
+
+button {
+  border-radius: 8px;
+}
+
+.card > p > a{
+    cursor: pointer;
+}
