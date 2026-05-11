@@ -7,6 +7,7 @@ import { AddContact } from './contacts/add-contact/add-contact';
 import { ViewContact } from './contacts/view-contact/view-contact';
 import { Profile } from './profile/profile';
 import { UpdateContact } from './contacts/update-contact/update-contact';
+import { RenderMode } from '@angular/ssr';
 
 
 export const routes: Routes = [
