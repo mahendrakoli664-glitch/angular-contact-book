@@ -1,5 +1,5 @@
 frontend/node_modules/
 Backend/node_modules/
-dist/
-Backend/.env
-frontend/.angular/
+frontend/dist/
+Backend/dist/
+.env
